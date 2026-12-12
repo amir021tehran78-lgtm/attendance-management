@@ -199,3 +199,17 @@ navigator.serviceWorker.getRegistrations().then(registrations => {
     ).join("\n\n")
   );
 });
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.getRegistrations().then(registrations => {
+    alert(
+      "تعداد ثبت‌شده: " + registrations.length +
+      "\n" +
+      registrations.map(r =>
+        "آدرس: " + r.scope +
+        "\nوضعیت فعال: " + (r.active ? "بله" : "خیر")
+      ).join("\n\n")
+    );
+  });
+}
+
