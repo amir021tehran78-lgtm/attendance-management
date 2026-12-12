@@ -182,3 +182,10 @@ themeToggle.addEventListener("click", function () {
     themeToggle.textContent = "🌙 حالت شب";
   }
 });
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+  navigator.serviceWorker.register("/attendance-management/service-worker.js")
+      .then(() => console.log("برنامه آماده اجرای آفلاین است"))
+      .catch(error => console.log("خطا در ثبت Service Worker:", error));
+  });
+}
