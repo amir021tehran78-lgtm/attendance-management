@@ -182,34 +182,14 @@ themeToggle.addEventListener("click", function () {
     themeToggle.textContent = "🌙 حالت شب";
   }
 });
+
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-  navigator.serviceWorker.register("/attendance-management/service-worker.js")
+    navigator.serviceWorker.register("/attendance-management/service-worker.js")
       .then(() => console.log("برنامه آماده اجرای آفلاین است"))
       .catch(error => console.log("خطا در ثبت Service Worker:", error));
   });
 }
-navigator.serviceWorker.getRegistrations().then(registrations => {
-  alert(
-    "تعداد Service Worker های ثبت‌شده: " + registrations.length +
-    "\n" +
-    registrations.map(r =>
-      "Scope: " + r.scope +
-      "\nActive: " + (r.active ? "بله" : "خیر")
-    ).join("\n\n")
-  );
-});
 
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.getRegistrations().then(registrations => {
-    alert(
-      "تعداد ثبت‌شده: " + registrations.length +
-      "\n" +
-      registrations.map(r =>
-        "آدرس: " + r.scope +
-        "\nوضعیت فعال: " + (r.active ? "بله" : "خیر")
-      ).join("\n\n")
-    );
-  });
-}
 
+  
