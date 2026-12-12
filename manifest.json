@@ -1,0 +1,14 @@
+
+{
+  "name": "سیستم مدیریت حضور و غیاب دانشجویان",
+  "short_name": "حضور و غیاب",
+  "description": "مدیریت حضور و غیاب دانشجویان",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f4f8",
+  "theme_color": "#2563eb",
+  "lang": "fa",
+  "dir": "rtl"
+}

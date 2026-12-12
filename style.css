@@ -1,0 +1,505 @@
+Amir:
+- {
+  box-sizing: border-box;
+  }
+
+body {
+direction: rtl;
+font-family: Tahoma, sans-serif;
+background: #f0f4f8;
+margin: 0;
+padding: 20px;
+}
+
+.container {
+max-width: 700px;
+margin: 30px auto;
+background: white;
+padding: 25px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 4px 15px #0001;
+}
+
+h1 {
+color: #1769aa;
+font-size: 24px;
+}
+
+p {
+color: #666;
+}
+
+.stats {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+gap: 10px;
+margin: 25px 0;
+}
+
+.stats div {
+background: #e8f2ff;
+padding: 15px;
+border-radius: 10px;
+color: #1769aa;
+font-weight: bold;
+}
+
+h2 {
+color: #333;
+}
+
+.add-student {
+display: flex;
+gap: 10px;
+margin-top: 15px;
+}
+
+.add-student input {
+flex: 1;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 14px;
+}
+
+.add-student button {
+padding: 10px 15px;
+background: #dbeafe;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+body {
+  background: linear-gradient(135deg, #eaf0f8, #dce6f1);
+  min-height: 100vh;
+}
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5eaf0;
+}
+  
+h1 {
+  color: #173b67;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+.stats div {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  color: #173b67;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+  border: 1px solid #dbeafe;
+  min-width: 100px;
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+#studentList {
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+#studentList li {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+#studentList li button {
+  margin: 5px;
+  min-width: 65px;
+}
+
+#studentList li strong {
+  color: #1e293b;
+  font-size: 15px;
+}
+#searchInput {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #dbeafe;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  margin: 15px 0;
+  background: #f8fafc;
+  transition: 0.3s;
+}
+
+#searchInput:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+}
+.add-student input {
+  padding: 13px;
+  border: 2px solid #dbeafe;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #f8fafc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.add-student input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+}
+.add-student button {
+  background: #2563eb;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  transition: 0.3s;
+}
+
+.add-student button:hover {
+  background: #1d4ed8;
+}
+#resetAttendanceBtn {
+  background: #dc2626;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  transition: 0.3s;
+}
+
+#resetAttendanceBtn:hover {
+  background: #b91c1c;
+}
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 15px;
+    margin: 15px auto;
+  }
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 600px) {
+  button {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+}
+@media (max-width: 600px) {
+  #studentList > div {
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 600px) {
+  #studentList strong {
+    font-size: 15px;
+  }
+}
+@media (max-width: 600px) {
+  input {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+@media (max-width: 600px) {
+  button {
+    margin: 4px;
+  }
+}
+button:active {
+  transform: scale(0.96);
+}
+button {
+  transition: all 0.2s ease;
+}
+#studentList > div {
+  transition: all 0.2s ease;
+}
+
+#studentList > div:hover {
+  transform: translateY(-3px);
+}
+#studentList > div {
+  border-radius: 12px;
+}
+#studentList > div {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+.student {
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+.student:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+.student strong {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+.student {
+  line-height: 1.8;
+}
+.student button {
+  margin: 5px;
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.student button:hover {
+  transform: scale(1.05);
+  filter: brightness(0.9);
+}
+.present {
+  color: #16a34a;
+  background: #dcfce7;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.absent {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.edit-btn {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 4px;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 4px;
+}
+.edit-btn:hover,
+.delete-btn:hover {
+  transform: scale(1.08);
+  cursor: pointer;
+  transition: 0.2s;
+}
+.nsition: all 0.3s ease;
+}
+
+.student:hover {
+  transform: translateY(-4px);
+}
+h1 {
+  color: #1565c0;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+#dateTime {
+  text-align: center;
+  color: #555;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+#welcomeMessage {
+  text-align: center;
+  color: #1565c0;
+  font-size: 16px;
+  font-weight: bold;
+  background: #e3f2fd;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+#addStudentBtn,
+#resetAttendanceBtn {
+  max-width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+  padding: 10px 12px;
+  white-space: normal;
+}
+@media (max-width: 600px) {
+  #addStudentBtn,
+  #resetAttendanceBtn {
+    width: 100%;
+    font-size: 13px;
+    padding: 9px 6px;
+  }
+}
+.student {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+/* =========================
+   حالت شب - تم سرمه‌ای
+========================= */
+
+body.dark-mode {
+  background: linear-gradient(135deg, #0f172a, #172554);
+  color: #e2e8f0;
+}
+
+body.dark-mode .container {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode h1 {
+  color: #93c5fd;
+}
+
+body.dark-mode h2 {
+  color: #e2e8f0;
+}
+
+body.dark-mode p {
+  color: #cbd5e1;
+}
+
+/* کارت های آمار */
+body.dark-mode .stats div {
+  background: #273449;
+  color: #93c5fd;
+  border-color: #475569;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* کارت دانشجو */
+body.dark-mode .student {
+  background: #273449;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+body.dark-mode .student strong {
+  color: #bfdbfe;
+}
+
+/* جستجو و افزودن دانشجو */
+body.dark-mode #searchInput,
+body.dark-mode .add-student input {
+  background: #172554;
+  color: #ffffff;
+  border-color: #475569;
+}
+
+body.dark-mode #searchInput:focus,
+body.dark-mode .add-student input:focus {
+  background: #1e3a5f;
+  border-color: #60a5fa;
+}
+
+/* تاریخ و ساعت */
+body.dark-mode #dateTime {
+  background: #273449;
+  color: #cbd5e1;
+}
+
+/* پیام خوشامدگویی */
+body.dark-mode #welcomeMessage {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
+
+/* وضعیت حضور و غیاب */
+body.dark-mode .present {
+  background: #14532d;
+  color: #bbf7d0;
+}
+
+body.dark-mode .absent {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+/* دکمه ویرایش */
+body.dark-mode .edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+/* دکمه حذف */
+body.dark-mode .delete-btn {
+  background: #dc2626;
+  color: white;
+}
+
+/* دکمه افزودن */
+body.dark-mode .add-student button {
+  background: #2563eb;
+  color: white;
+}
+
+/* دکمه تغییر تم */
+body.dark-mode #themeToggle {
+  background: #334155;
+  color: #facc15;
+}
+
+/* دکمه بازنشانی */
+body.dark-mode #resetAttendanceBtn {
+  background: #dc2626;
+  color: white;
+}

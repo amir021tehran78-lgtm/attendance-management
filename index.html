@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سیستم حضور و غیاب</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+    <button id="themeToggle">
+  🌙 حالت شب
+</button>
+    <h1>سیستم حضور و غیاب دانشجویان</h1>
+    <div id="dateTime"></div>
+    <div id="welcomeMessage">
+  به سیستم حضور و غیاب خوش آمدید 🌹
+    </div>
+    <p>به سامانه مدیریت حضور و غیاب خوش آمدید</p>
+
+    <div class="stats">
+      <div>تعداد دانشجویان: <span id="total">0</span></div>
+      <div>حاضر: <span id="present">0</span></div>
+      <div>غایب: <span id="absent">0</span></div>
+    </div>
+
+    
+<h2>لیست دانشجویان</h2>
+
+<input
+  type="text"
+  id="searchInput"
+  placeholder="جست‌وجوی نام دانشجو..."
+>
+
+<div class="add-student">
+  <input
+    type="text"
+    id="newStudentName"
+    placeholder="نام دانشجوی جدید را وارد کنید"
+  >
+
+  <button id="addStudentBtn">
+    افزودن دانشجو
+  </button>
+  <button id="resetAttendanceBtn">
+  بازنشانی حضور و غیاب
+  </button>
+</div>
+    
+
+    <div id="studentList">
+      هنوز دانشجویی ثبت نشده است.
+    </div>
+  </div>
+
+</body>
+</html>
