@@ -189,3 +189,13 @@ if ("serviceWorker" in navigator) {
       .catch(error => console.log("خطا در ثبت Service Worker:", error));
   });
 }
+navigator.serviceWorker.getRegistrations().then(registrations => {
+  alert(
+    "تعداد Service Worker های ثبت‌شده: " + registrations.length +
+    "\n" +
+    registrations.map(r =>
+      "Scope: " + r.scope +
+      "\nActive: " + (r.active ? "بله" : "خیر")
+    ).join("\n\n")
+  );
+});
