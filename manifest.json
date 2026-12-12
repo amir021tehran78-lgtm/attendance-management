@@ -3,7 +3,7 @@
   "name": "سیستم مدیریت حضور و غیاب دانشجویان",
   "short_name": "حضور و غیاب",
   "description": "مدیریت حضور و غیاب دانشجویان",
-  ""start_url": "/attendance-management/",
+  "start_url": "/attendance-management/",
 "scope": "/attendance-management/",
   "display": "standalone",
   "orientation": "portrait",
